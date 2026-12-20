@@ -1,4 +1,4 @@
-# hello-world-ts
+# test
 
 A minimal TypeScript Hello World project.
 
